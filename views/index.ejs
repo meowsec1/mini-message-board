@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Messageboard</title>
+</head>
+<body>
+    <h1> <%= title %> </h1>
+    <% messages.map((message, index) => { %>
+        <p><%= message.user %> said: <%= message.text %> on: <%= message.added %> <a href='/messages/<%= index %>''>See more details</a></p> 
+    <% }) %>
+    <a href="/new">Create a new post</a>
+</body>
+</html>
